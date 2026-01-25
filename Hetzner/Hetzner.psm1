@@ -1,3 +1,5 @@
+#requires -version 5.0
+
 #
 # Copyright (c) 2026
 # valo.media GmbH
